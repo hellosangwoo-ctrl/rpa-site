@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rigidpointadvisory.com/guide/</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rigidpointadvisory.com/guide/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rigidpointadvisory.com/guide/skin-care-client-chart/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rigidpointadvisory.com/guide/eyelash-client-chart/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rigidpointadvisory.com/guide/client-consultation-card/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rigidpointadvisory.com/guide/win-back-messages/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rigidpointadvisory.com/guide/salon-tablet-counter-setup/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rigidpointadvisory.com/guide/kakao-channel-auto-reply/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -25,5 +28,4 @@
   <url><loc>https://rigidpointadvisory.com/guide/churn-alert-explained/</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rigidpointadvisory.com/guide/waxing-booking-cycle/</loc><lastmod>2026-10-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rigidpointadvisory.com/guide/pet-grooming-chart/</loc><lastmod>2026-10-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://rigidpointadvisory.com/guide/eyelash-client-chart/</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

@@ -79,7 +79,7 @@ const head = ({ title, description, url, type = 'article', jsonld }) => `<!docty
 const CTA = `<aside class="cta-box">
   <div class="k">오셔요</div>
   <h2>단골 손님이 계속 오실 수 있게.</h2>
-  <p>안 오는 단골을 먼저 알려 주는 고객관리 앱입니다. 미용실·네일·속눈썹·왁싱 원장님의 손님별 고객차트에 방문이 쌓이면 손님마다 다른 재방문 주기를 기억해 뜸해진 손님을 먼저 알려드리고, 그 손님에게 맞는 안부 문자를 준비해 드립니다. 예약장부와 예약 확인 문자도 함께 들어 있고, Starter는 무료로 시작할 수 있습니다.</p>
+  <p>안 오는 단골을 먼저 알려 주는 고객관리 앱입니다. 미용실·네일·속눈썹·왁싱 원장님과 출장 세차 기사님의 손님별 고객차트에 방문이 쌓이면 손님마다 다른 재방문 주기를 기억해 뜸해진 손님을 먼저 알려드리고, 그 손님에게 맞는 안부 문자를 준비해 드립니다. 예약장부와 예약 확인 문자도 함께 들어 있고, Starter는 무료로 시작할 수 있습니다.</p>
   <div class="btns"><a class="btn w" href="${APP_STORE}">App Store</a><a class="btn o" href="${PLAY}">Google Play</a></div>
 </aside>`;
 
@@ -141,11 +141,11 @@ function hubPage(all) {
     isPartOf: { '@id': `${SITE}/#org` },
     hasPart: all.map(p => ({ '@type': 'Article', headline: p.title, url: p.url, dateModified: p.updated })) };
   return head({ title: '오셔요 원장님 가이드 — 단골·고객관리·노쇼 실무', type: 'website',
-    description: '미용실·네일·속눈썹·왁싱 원장님을 위한 고객관리 실무 가이드. 고객차트 정리법, 단골 재방문 주기 관리, 뜸해진 손님 연락, 노쇼 줄이기.',
+    description: '미용실·네일·속눈썹·왁싱 원장님과 출장 세차 기사님을 위한 고객관리 실무 가이드. 고객차트 정리법, 단골 재방문 주기 관리, 뜸해진 손님 연락, 노쇼 줄이기.',
     url, jsonld }) + `
 <main class="wrap art">
   <h1>원장님 가이드</h1>
-  <p class="answer">미용실·네일·속눈썹·왁싱 원장님이 단골·고객관리·노쇼에서 바로 써먹을 수 있는 실무 글을 모았습니다. 어떤 앱을 쓰든 통하는 방법을 먼저 쓰고, 오셔요에서는 어떻게 하는지 마지막에 붙였습니다.</p>
+  <p class="answer">미용실·네일·속눈썹·왁싱 원장님과 출장 세차 기사님이 단골·고객관리·노쇼에서 바로 써먹을 수 있는 실무 글을 모았습니다. 어떤 앱을 쓰든 통하는 방법을 먼저 쓰고, 오셔요에서는 어떻게 하는지 마지막에 붙였습니다.</p>
   <ul class="hub">
 ${all.map(p => `    <li><a href="/guide/${p.slug}/"><b>${esc(p.title)}</b><span>${esc(p.description)}</span><small>갱신 ${p.updated}</small></a></li>`).join('\n')}
   </ul>
